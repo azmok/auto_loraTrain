@@ -35,7 +35,7 @@ optimizer_args = [ "weight_decay=0.01", "decouple=True", "use_bias_correction=Tr
 optimizer_type = "Prodigy"
 output_dir = "output/lora_dim_36"
 output_name = "lora_rank_36"
-pretrained_model_name_or_path = "runwayml/stable-diffusion-v1-5"
+pretrained_model_name_or_path = "C:\Users\index\.cache\huggingface\hub\models--runwayml--stable-diffusion-v1-5\snapshots\451f4fe16113bff5a5d2269ed5ad43b0592e9a14\unet\diffusion_pytorch_model.safetensors"
 prior_loss_weight = 1
 resolution = "768,768"
 sample_every_n_epochs = 1

@@ -1,2 +1,2 @@
-step = 4
-network_rank = [32-64]
+step = 1
+network_rank = [33-39]
